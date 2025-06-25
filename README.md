@@ -25,8 +25,8 @@ Hệ thống Quản lý Bán thực phẩm được xây dựng trên nền tả
 
 ## UML
 
-![image](anh/Activity_Diagram.jpg)
-![image](anh/Class_Diagram.jpg)
+![image](anh/Activity_Diagram.png)
+![image](anh/Class_Diagram.png)
 
 ## Link
 
