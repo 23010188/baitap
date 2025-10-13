@@ -40,3 +40,4 @@ Sau khi tải file về, thực hiện các bước sau:
 2. Đổi tên file `.env.example` thành `.env`
 3. Tạo khóa ứng dụng: `php artisan key:generate`
 4. Khởi chạy hệ thống: `php artisan serve`
+# baitap
